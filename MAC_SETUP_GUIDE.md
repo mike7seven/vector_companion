@@ -70,7 +70,7 @@ brew install --cask blackhole-2ch
 ### 3. Environment Setup
 The Python environment and dependencies are already installed. The virtual environment is located at:
 ```
-/Users/michaelweihrouch/Local/Projects/Vector Companion/vector_companion-main/vector_companion_env/
+~/vector/vector_companion_env/
 ```
 
 ### 4. Ollama Models
@@ -94,7 +94,7 @@ Key changes for Mac:
 
 #### Option 1: Using the Activation Script (Recommended)
 ```bash
-cd "/Users/michaelweihrouch/Local/Projects/Vector Companion/vector_companion-main"
+cd "~/vector"
 ./activate_mac.sh
 ```
 
@@ -105,7 +105,7 @@ cd "/Users/michaelweihrouch/Local/Projects/Vector Companion/vector_companion-mai
 
 #### Option 2: Manual Activation
 ```bash
-cd "/Users/michaelweihrouch/Local/Projects/Vector Companion/vector_companion-main"
+cd "~/vector"
 source vector_companion_env/bin/activate
 export OLLAMA_FLASH_ATTENTION=1
 export OLLAMA_KV_CACHE_TYPE=q8_0
